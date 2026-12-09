@@ -207,8 +207,7 @@ public class Game {
             System.out.println("- " + inventory.get(i).getName());
         } 
         System.out.println("----------------");
-
-
+    }
 
     // Check which room the player is in and if they have completed the puzzle for that room, if not then it will play.
 
