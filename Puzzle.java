@@ -112,7 +112,6 @@ public class Puzzle {
 
     }
 
-    // Cody
     public boolean FrontEntrance() {
         System.out.println("Guard: You think I'll just let you in? Not without solving this riddle first.");
         System.out.println("You see a riddle written on the door:");
@@ -258,7 +257,6 @@ public class Puzzle {
         }
     }
 
-    // Taqi
     public boolean Courtyard() {
         // TODO Auto-generated method stub
 

@@ -2,7 +2,7 @@
 
 A command-line adventure game written in Java. You play as a billiards fan in **Pooltopia**, a city where humans and robots play pool together, and you have to break your best friend Rob (a robot who got arrested for being *too good*) out of prison.
 
-Team project for Computer Programming II (Java) at UMBC, Fall 2024. I built the core `Game` class (room map, command handling, puzzle state) and wrote the story and room descriptions.
+Team project for Computer Programming II (Java) at UMBC, Spring 2024. I wrote the security and hallway puzzles, the `Option`, `Password` and `halltiles` classes, and the room descriptions.
 
 ## How it plays
 
@@ -51,3 +51,4 @@ Concepts it practices: classes and inheritance (`Room extends Thing`), construct
 ## Changelog
 
 - **Dec 2026:** Fixed two compile errors (a missing closing brace in `Game.displayInfo` and a class-name typo in `halltiles.java`) so the project builds cleanly with `javac *.java`. Added this README.
+- **Dec 2026:** Corrected the semester and my role description, and removed teammate names from code comments.
